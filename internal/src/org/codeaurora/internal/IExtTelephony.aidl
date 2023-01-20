@@ -129,13 +129,6 @@ interface IExtTelephony {
     int getPhoneIdForECall();
 
     /**
-    * Set Primary card on given slot.
-    * @param - slotId to be set as Primary Card.
-    * @return void
-    */
-    void setPrimaryCardOnSlot(int slotId);
-
-    /**
     * Check is FDN is enabled or not.
     * @param - void
     * @return true or false
@@ -172,13 +165,6 @@ interface IExtTelephony {
     * Requires permission: android.Manifest.permission.MODIFY_PHONE_STATE
     */
     boolean writeEfToIcc(int slotId, int family, int efId, in byte[] efData);
-
-    /**
-    * Get primary stack phone id.
-    * @param - void
-    * @return phone id
-    */
-    int getPrimaryStackPhoneId();
 
     /**
     * Check if number is emergency number or not.
@@ -264,21 +250,6 @@ interface IExtTelephony {
             int phoneId);
 
     /**
-    * Returns ID of the slot in which PrimaryCarrier SIM card is present.
-    * If none of the slots contains PrimaryCarrier SIM, this would return '-1'
-    * Supported values: 0, 1, -1
-    */
-    int getPrimaryCarrierSlotId();
-
-    /**
-    * Check if slotId has PrimaryCarrier SIM card present or not.
-    * @param - slotId
-    * @return true or false
-    * Requires permission: android.Manifest.permission.READ_PRIVILEGED_PHONE_STATE
-    */
-    boolean isPrimaryCarrierSlotId(int slotId);
-
-    /**
     * Change SMSC address based on slotId.
     * @param - slotId
     * @param - SMSC address
@@ -318,13 +289,6 @@ interface IExtTelephony {
     * @return true or false
     */
     boolean isVendorApkAvailable(String packageName);
-
-    /**
-    * Get current primary card slot Id.
-    * @param - void
-    * @return slot index
-    */
-    int getCurrentPrimaryCardSlotId();
 
     /**
     * Async api
