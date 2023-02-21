@@ -68,6 +68,9 @@ public class QtiCallConstants {
     /* Call encryption status extra key. The value will be a boolean. */
     public static final String CALL_ENCRYPTION_EXTRA_KEY = "CallEncryption";
 
+    /* Call History Info extra key. The value will be a ArrayList of Strings. */
+    public static final String EXTRAS_CALL_HISTORY_INFO = "CallHistoryInfo";
+
     /* Call fail code extra key name */
     public static final String EXTRAS_KEY_CALL_FAIL_EXTRA_CODE  = "CallFailExtraCode";
 
@@ -329,23 +332,18 @@ public class QtiCallConstants {
     public static final int CALL_COMPOSER_MODE = 1004;
 
     /**
-     * Key values for the pre alerting call elements
+     * Key values for the Call Composer elements
      */
-    // Intent action broadcasted when pre alerting call elements are available for MT
-    public static final String ACTION_PRE_ALERTING_CALL_INFO =
-            "org.codeaurora.intent.action.PRE_ALERTING_CALL_INFO";
-    // Set for MT pre alerting call (unique ID to match each call)
+    // Intent action broadcasted when call composer elements are available for MT
+    public static final String ACTION_CALL_COMPOSER_INFO =
+            "org.codeaurora.intent.action.CALL_COMPOSER_INFO";
+    // set for MT call composer call (unique ID to match each call)
     // Type: int
-    public static String EXTRA_PRE_ALERTING_CALL_TOKEN = "pre_alerting_call_token";
-    public static final int INVALID_TOKEN = -1;
+    public static String EXTRA_CALL_COMPOSER_TOKEN = "call_composer_token";
 
-    // Set for MT pre alerting call (unique ID to match subscription)
-    // Type: int
-    public static final String EXTRA_PRE_ALERTING_CALL_PHONE_ID = " pre_alerting_call_phoneId";
-
-    // Set for MT pre alerting call (only set when the call has ended)
+    // set for MT call composer call (only set when the call has ended)
     // Type: boolean
-    public static String EXTRA_PRE_ALERTING_CALL_ENDED = "pre_alerting_call_ended";
+    public static String EXTRA_CALL_COMPOSER_CALL_ENDED = "call_composer_call_ended";
 
     // set for call composer call
     public static String EXTRA_CALL_COMPOSER_INFO = "call_composer_info";
@@ -378,25 +376,6 @@ public class QtiCallConstants {
     // Type: double
     public static String EXTRA_CALL_COMPOSER_LOCATION_LONGITUDE =
             "call_composer_location_longitude";
-
-    // Set for eCnam info
-    public static String EXTRA_CALL_ECNAM = "call_ecnam";
-
-    // Set when ecnam display name is added
-    // Type: String
-    public static final String EXTRA_CALL_ECNAM_DISPLAY_NAME = "call_ecnam_display_name";
-
-    // Set when ecnam icon url is added
-    // Type: parcelable Uri
-    public static final String EXTRA_CALL_ECNAM_ICON = "call_ecnam_icon";
-
-    // Set when ecnam info url is added
-    // Type: parcelable Uri
-    public static final String EXTRA_CALL_ECNAM_INFO = "call_ecnam_info";
-
-    // Set when ecnam card url is added
-    // Type: parcelable Uri
-    public static final String EXTRA_CALL_ECNAM_CARD = "call_ecnam_card";
 
     /**
      * User setting to control whether dialing call composer calls are allowed
@@ -446,11 +425,6 @@ public class QtiCallConstants {
     public static final String EXTRAS_CALL_PROGRESS_INFO_TYPE = "CallProgInfoType";
     public static final String EXTRAS_CALL_PROGRESS_REASON_CODE = "CallProgReasonCode";
     public static final String EXTRAS_CALL_PROGRESS_REASON_TEXT = "CallProgReasonText";
-
-    // Call audio quality constants.
-    public static final int CALL_AUDIO_QUALITY_NO_HD = 0;
-    public static final int CALL_AUDIO_QUALITY_HD = 1;
-    public static final int CALL_AUDIO_QUALITY_HD_PLUS = 2;
 
     /*Sms call back constants*/
     public static final int SCBM_STATUS_EXIT = 0;
